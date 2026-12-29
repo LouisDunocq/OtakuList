@@ -1,0 +1,487 @@
+[
+    {
+        "titre_original": "進撃の巨人 (Shingeki no Kyojin)",
+        "titre_francais": "L'Attaque des Titans",
+        "type": "Manga / Anime",
+        "genre": [
+            "Action",
+            "Dark Fantasy",
+            "Mystère"
+        ],
+        "auteur": "Hajime Isayama",
+        "annee_parution": 2009,
+        "statut": "Terminé",
+        "studio_animation": "Wit Studio / MAPPA",
+        "nombre_tomes": 34,
+        "nombre_episodes": 89,
+        "image_anime": "/images/anime/l_attaque_des_titans.jpg",
+        "image_manga": "/images/manga/l_attaque_des_titans.jpg"
+    },
+    {
+        "titre_original": "ONE PIECE",
+        "titre_francais": "One Piece",
+        "type": "Manga / Anime",
+        "genre": [
+            "Aventure",
+            "Action",
+            "Fantasy"
+        ],
+        "auteur": "Eiichiro Oda",
+        "annee_parution": 1997,
+        "statut": "En cours",
+        "studio_animation": "Toei Animation",
+        "nombre_tomes": 110,
+        "nombre_episodes": 1100,
+        "image_anime": "/images/anime/one_piece.jpg",
+        "image_manga": "/images/manga/one_piece.jpg"
+    },
+    {
+        "titre_original": "DEATH NOTE",
+        "titre_francais": "Death Note",
+        "type": "Manga / Anime",
+        "genre": [
+            "Thriller psychologique",
+            "Supernaturel"
+        ],
+        "auteur": "Tsugumi Ōba / Takeshi Obata",
+        "annee_parution": 2003,
+        "statut": "Terminé",
+        "studio_animation": "Madhouse",
+        "nombre_tomes": 12,
+        "nombre_episodes": 37,
+        "image_anime": "/images/anime/death_note.jpg",
+        "image_manga": "/images/manga/death_note.jpg"
+    },
+    {
+        "titre_original": "鬼滅の刃 (Kimetsu no Yaiba)",
+        "titre_francais": "Demon Slayer",
+        "type": "Manga / Anime",
+        "genre": [
+            "Action",
+            "Historique",
+            "Supernaturel"
+        ],
+        "auteur": "Koyoharu Gotōge",
+        "annee_parution": 2016,
+        "statut": "Terminé",
+        "studio_animation": "ufotable",
+        "nombre_tomes": 23,
+        "nombre_episodes": 63,
+        "image_anime": "/images/anime/demon_slayer.jpg",
+        "image_manga": "/images/manga/demon_slayer.jpg"
+    },
+    {
+        "titre_original": "FULLMETAL ALCHEMIST",
+        "titre_francais": "Fullmetal Alchemist: Brotherhood",
+        "type": "Manga / Anime",
+        "genre": [
+            "Aventure",
+            "Steampunk",
+            "Action"
+        ],
+        "auteur": "Hiromu Arakawa",
+        "annee_parution": 2001,
+        "statut": "Terminé",
+        "studio_animation": "Bones",
+        "nombre_tomes": 27,
+        "nombre_episodes": 64,
+        "image_anime": "/images/anime/fullmetal_alchemist__brotherhood.jpg",
+        "image_manga": "/images/manga/fullmetal_alchemist__brotherhood.jpg"
+    },
+    {
+        "titre_original": "呪術廻戦 (Jujutsu Kaisen)",
+        "titre_francais": "Jujutsu Kaisen",
+        "type": "Manga / Anime",
+        "genre": [
+            "Action",
+            "Dark Fantasy",
+            "Surnaturel"
+        ],
+        "auteur": "Gege Akutami",
+        "annee_parution": 2018,
+        "statut": "Terminé",
+        "studio_animation": "MAPPA",
+        "nombre_tomes": 27,
+        "nombre_episodes": 47,
+        "image_anime": "/images/anime/jujutsu_kaisen.jpg",
+        "image_manga": "/images/manga/jujutsu_kaisen.jpg"
+    },
+    {
+        "titre_original": "NARUTO",
+        "titre_francais": "Naruto",
+        "type": "Manga / Anime",
+        "genre": [
+            "Action",
+            "Arts martiaux",
+            "Aventure"
+        ],
+        "auteur": "Masashi Kishimoto",
+        "annee_parution": 1999,
+        "statut": "Terminé",
+        "studio_animation": "Studio Pierrot",
+        "nombre_tomes": 72,
+        "nombre_episodes": 720,
+        "image_anime": "/images/anime/naruto.jpg",
+        "image_manga": "/images/manga/naruto.jpg"
+    },
+    {
+        "titre_original": "僕のヒーローアカデミア (Boku no Hero Academia)",
+        "titre_francais": "My Hero Academia",
+        "type": "Manga / Anime",
+        "genre": [
+            "Action",
+            "Super-héros",
+            "Scolaire"
+        ],
+        "auteur": "Kōhei Horikoshi",
+        "annee_parution": 2014,
+        "statut": "Terminé",
+        "studio_animation": "Bones",
+        "nombre_tomes": 42,
+        "nombre_episodes": 150,
+        "image_anime": "/images/anime/my_hero_academia.jpg",
+        "image_manga": "/images/manga/my_hero_academia.jpg"
+    },
+    {
+        "titre_original": "チェンソーマン (Chainsaw Man)",
+        "titre_francais": "Chainsaw Man",
+        "type": "Manga / Anime",
+        "genre": [
+            "Action",
+            "Gore",
+            "Dark Fantasy"
+        ],
+        "auteur": "Tatsuki Fujimoto",
+        "annee_parution": 2018,
+        "statut": "En cours",
+        "studio_animation": "MAPPA",
+        "nombre_tomes": 18,
+        "nombre_episodes": 12,
+        "image_anime": "/images/anime/chainsaw_man.jpg",
+        "image_manga": "/images/manga/chainsaw_man.jpg"
+    },
+    {
+        "titre_original": "HUNTER×HUNTER",
+        "titre_francais": "Hunter x Hunter",
+        "type": "Manga / Anime",
+        "genre": [
+            "Aventure",
+            "Action",
+            "Fantasy"
+        ],
+        "auteur": "Yoshihiro Togashi",
+        "annee_parution": 1998,
+        "statut": "En cours",
+        "studio_animation": "Madhouse",
+        "nombre_tomes": 38,
+        "nombre_episodes": 148,
+        "image_anime": "/images/anime/hunter_x_hunter.jpg",
+        "image_manga": "/images/manga/hunter_x_hunter.jpg"
+    },
+    {
+        "titre_original": "BLEACH",
+        "titre_francais": "Bleach",
+        "type": "Manga / Anime",
+        "genre": [
+            "Action",
+            "Surnaturel",
+            "Aventure"
+        ],
+        "auteur": "Tite Kubo",
+        "annee_parution": 2001,
+        "statut": "Terminé",
+        "studio_animation": "Studio Pierrot",
+        "nombre_tomes": 74,
+        "nombre_episodes": 392,
+        "image_anime": "/images/anime/bleach.jpg",
+        "image_manga": "/images/manga/bleach.jpg"
+    },
+    {
+        "titre_original": "DRAGON BALL",
+        "titre_francais": "Dragon Ball",
+        "type": "Manga / Anime",
+        "genre": [
+            "Arts martiaux",
+            "Aventure",
+            "Science-fiction"
+        ],
+        "auteur": "Akira Toriyama",
+        "annee_parution": 1984,
+        "statut": "Terminé",
+        "studio_animation": "Toei Animation",
+        "nombre_tomes": 42,
+        "nombre_episodes": 444,
+        "image_anime": "/images/anime/dragon_ball.jpg",
+        "image_manga": "/images/manga/dragon_ball.jpg"
+    },
+    {
+        "titre_original": "SPY×FAMILY",
+        "titre_francais": "Spy x Family",
+        "type": "Manga / Anime",
+        "genre": [
+            "Comédie",
+            "Espionnage",
+            "Tranche de vie"
+        ],
+        "auteur": "Tatsuya Endō",
+        "annee_parution": 2019,
+        "statut": "En cours",
+        "studio_animation": "Wit Studio / CloverWorks",
+        "nombre_tomes": 14,
+        "nombre_episodes": 37,
+        "image_anime": "/images/anime/spy_x_family.jpg",
+        "image_manga": "/images/manga/spy_x_family.jpg"
+    },
+    {
+        "titre_original": "葬送のフリーレン (Sōsō no Frieren)",
+        "titre_francais": "Frieren",
+        "type": "Manga / Anime",
+        "genre": [
+            "Fantasy",
+            "Aventure",
+            "Tranche de vie"
+        ],
+        "auteur": "Kanehito Yamada / Tsukasa Abe",
+        "annee_parution": 2020,
+        "statut": "En cours",
+        "studio_animation": "Madhouse",
+        "nombre_tomes": 13,
+        "nombre_episodes": 28,
+        "image_anime": "/images/anime/frieren.jpg",
+        "image_manga": "/images/manga/frieren.jpg"
+    },
+    {
+        "titre_original": "カウボーイビバップ (Cowboy Bebop)",
+        "titre_francais": "Cowboy Bebop",
+        "type": "Manga / Anime",
+        "genre": [
+            "Science-fiction",
+            "Neo-noir",
+            "Espace"
+        ],
+        "auteur": "Hajime Yatate / Shin'ichirō Watanabe",
+        "annee_parution": 1998,
+        "statut": "Terminé",
+        "studio_animation": "Sunrise",
+        "nombre_tomes": 3,
+        "nombre_episodes": 26,
+        "image_anime": "/images/anime/cowboy_bebop.jpg",
+        "image_manga": "/images/manga/cowboy_bebop.jpg"
+    },
+    {
+        "titre_original": "新世紀エヴァンゲリオン (Shin Seiki Evangerion)",
+        "titre_francais": "Neon Genesis Evangelion",
+        "type": "Manga / Anime",
+        "genre": [
+            "Mecha",
+            "Psychologique",
+            "Science-fiction"
+        ],
+        "auteur": "Hideaki Anno",
+        "annee_parution": 1995,
+        "statut": "Terminé",
+        "studio_animation": "Gainax",
+        "nombre_tomes": 14,
+        "nombre_episodes": 26,
+        "image_anime": "/images/anime/neon_genesis_evangelion.jpg",
+        "image_manga": "/images/manga/neon_genesis_evangelion.jpg"
+    },
+    {
+        "titre_original": "MONSTER",
+        "titre_francais": "Monster",
+        "type": "Manga / Anime",
+        "genre": [
+            "Thriller policier",
+            "Psychologique",
+            "Mystère"
+        ],
+        "auteur": "Naoki Urasawa",
+        "annee_parution": 1994,
+        "statut": "Terminé",
+        "studio_animation": "Madhouse",
+        "nombre_tomes": 18,
+        "nombre_episodes": 74,
+        "image_anime": "/images/anime/monster.jpg",
+        "image_manga": "/images/manga/monster.jpg"
+    },
+    {
+        "titre_original": "ベルセルク (Berserk)",
+        "titre_francais": "Berserk",
+        "type": "Manga / Anime",
+        "genre": [
+            "Dark Fantasy",
+            "Gore",
+            "Action"
+        ],
+        "auteur": "Kentaro Miura",
+        "annee_parution": 1989,
+        "statut": "En cours",
+        "studio_animation": "OLM / GEMBA",
+        "nombre_tomes": 42,
+        "nombre_episodes": 36,
+        "image_anime": "/images/anime/berserk.jpg",
+        "image_manga": "/images/manga/berserk.jpg"
+    },
+    {
+        "titre_original": "ヴィンランド・サガ (Vinland Saga)",
+        "titre_francais": "Vinland Saga",
+        "type": "Manga / Anime",
+        "genre": [
+            "Historique",
+            "Action",
+            "Drame"
+        ],
+        "auteur": "Makoto Yukimura",
+        "annee_parution": 2005,
+        "statut": "En cours",
+        "studio_animation": "Wit Studio / MAPPA",
+        "nombre_tomes": 28,
+        "nombre_episodes": 48,
+        "image_anime": "/images/anime/vinland_saga.jpg",
+        "image_manga": "/images/manga/vinland_saga.jpg"
+    },
+    {
+        "titre_original": "ハイキュー!! (Haikyū!!)",
+        "titre_francais": "Haikyu!!",
+        "type": "Manga / Anime",
+        "genre": [
+            "Sport",
+            "Comédie",
+            "Scolaire"
+        ],
+        "auteur": "Haruichi Furudate",
+        "annee_parution": 2012,
+        "statut": "Terminé",
+        "studio_animation": "Production I.G",
+        "nombre_tomes": 45,
+        "nombre_episodes": 85,
+        "image_anime": "/images/anime/haikyu__.jpg",
+        "image_manga": "/images/manga/haikyu__.jpg"
+    },
+    {
+        "titre_original": "STEINS;GATE",
+        "titre_francais": "Steins;Gate",
+        "type": "Manga / Anime",
+        "genre": [
+            "Science-fiction",
+            "Voyage temporel",
+            "Thriller"
+        ],
+        "auteur": "5pb. / Nitroplus",
+        "annee_parution": 2011,
+        "statut": "Terminé",
+        "studio_animation": "White Fox",
+        "nombre_tomes": 3,
+        "nombre_episodes": 24,
+        "image_anime": "/images/anime/steins_gate.jpg",
+        "image_manga": "/images/manga/steins_gate.jpg"
+    },
+    {
+        "titre_original": "モブサイコ100 (Mob Saiko Hyaku)",
+        "titre_francais": "Mob Psycho 100",
+        "type": "Manga / Anime",
+        "genre": [
+            "Action",
+            "Comédie",
+            "Surnaturel"
+        ],
+        "auteur": "ONE",
+        "annee_parution": 2012,
+        "statut": "Terminé",
+        "studio_animation": "Bones",
+        "nombre_tomes": 16,
+        "nombre_episodes": 37,
+        "image_anime": "/images/anime/mob_psycho_100.jpg",
+        "image_manga": "/images/manga/mob_psycho_100.jpg"
+    },
+    {
+        "titre_original": "東京喰種 (Tōkyō Gūru)",
+        "titre_francais": "Tokyo Ghoul",
+        "type": "Manga / Anime",
+        "genre": [
+            "Dark Fantasy",
+            "Horreur",
+            "Action"
+        ],
+        "auteur": "Sui Ishida",
+        "annee_parution": 2011,
+        "statut": "Terminé",
+        "studio_animation": "Studio Pierrot",
+        "nombre_tomes": 30,
+        "nombre_episodes": 48,
+        "image_anime": "/images/anime/tokyo_ghoul.jpg",
+        "image_manga": "/images/manga/tokyo_ghoul.jpg"
+    },
+    {
+        "titre_original": "Code Geass 反逆のルルーシュ",
+        "titre_francais": "Code Geass: Lelouch of the Rebellion",
+        "type": "Manga / Anime",
+        "genre": [
+            "Mecha",
+            "Stratégie",
+            "Psychologique"
+        ],
+        "auteur": "Gorō Taniguchi / Ichirō Ōkouchi",
+        "annee_parution": 2006,
+        "statut": "Terminé",
+        "studio_animation": "Sunrise",
+        "nombre_tomes": 8,
+        "nombre_episodes": 50,
+        "image_anime": "/images/anime/code_geass__lelouch_of_the_rebellion.jpg",
+        "image_manga": "/images/manga/code_geass__lelouch_of_the_rebellion.jpg"
+    },
+    {
+        "titre_original": "ジョジョの奇妙な冒険 (JoJo no Kimyō na Bōken)",
+        "titre_francais": "JoJo's Bizarre Adventure",
+        "type": "Manga / Anime",
+        "genre": [
+            "Action",
+            "Aventure",
+            "Surnaturel"
+        ],
+        "auteur": "Hirohiko Araki",
+        "annee_parution": 1987,
+        "statut": "En cours",
+        "studio_animation": "David Production",
+        "nombre_tomes": 134,
+        "nombre_episodes": 190,
+        "image_anime": "/images/anime/jojo_s_bizarre_adventure.jpg",
+        "image_manga": "/images/manga/jojo_s_bizarre_adventure.jpg"
+    },
+    {
+        "titre_original": "ONE PUNCH-MAN",
+        "titre_francais": "One-Punch Man",
+        "type": "Manga / Anime",
+        "genre": [
+            "Action",
+            "Comédie",
+            "Parodie"
+        ],
+        "auteur": "ONE / Yusuke Murata",
+        "annee_parution": 2012,
+        "statut": "En cours",
+        "studio_animation": "Madhouse / J.C.Staff",
+        "nombre_tomes": 31,
+        "nombre_episodes": 24,
+        "image_anime": "/images/anime/one_punch_man.jpg",
+        "image_manga": "/images/manga/one_punch_man.jpg"
+    },
+    {
+        "titre_original": "薬屋のひとりごと (Kusuriya no Hitorigoto)",
+        "titre_francais": "Les Carnets de l'apothicaire",
+        "type": "Manga / Anime",
+        "genre": [
+            "Historique",
+            "Mystère",
+            "Drame"
+        ],
+        "auteur": "Natsu Hyūga",
+        "annee_parution": 2017,
+        "statut": "En cours",
+        "studio_animation": "TOHO Animation Studio / OLM",
+        "nombre_tomes": 13,
+        "nombre_episodes": 24,
+        "image_anime": "/images/anime/les_carnets_de_l_apothicaire.jpg",
+        "image_manga": "/images/manga/les_carnets_de_l_apothicaire.jpg"
+    }
+]

@@ -1,0 +1,1442 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&display=swap');
+
+/* --- BASE & VARIABLES --- */
+:root {
+    --bg-main: #ffffff;       /* Fond blanc principal */
+    --panel-dark: #1A1A24;    /* Couleur d'origine des cartes et du header */
+    --text-dark: #1A1A24;     /* Texte sur fond blanc */
+    --text-light: #e2e8f0;    /* Texte clair dans les cartes d'origine */
+    --accent: #ff2a5f;        /* Rose / Rouge néon */
+    --border: #2f2f40;        /* Bordure d'origine des cartes */
+    --font: 'Space Grotesk', sans-serif;
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: var(--bg-main);
+    color: var(--text-dark);
+    font-family: var(--font);
+    font-size: 1rem;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* --- TYPOGRAPHIE --- */
+h1 {
+    font-size: clamp(2rem, 4vw, 3.5rem);
+    font-weight: 700;
+    letter-spacing: -0.03em;
+    text-transform: uppercase;
+    text-align: left;
+    margin: 40px 30px 20px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid var(--panel-dark);
+}
+
+/* --- HEADER & NAV (STYLAGE D'ORIGINE INTACT) --- */
+.main-header {
+    background-color: var(--panel-dark);
+}
+
+nav {
+    display: flex;
+    align-items: stretch;
+    padding: 0 30px;
+    background-color: var(--panel-dark);
+    height: 90px;
+    border-bottom: 2px solid var(--accent);
+}
+
+nav img {
+    margin-right: 15px;
+    border-radius: 8px;
+    align-self: center;
+}
+
+nav h2 {
+    font-size: 1.5rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-right: auto;
+    color: #ffffff;
+    align-self: center;
+}
+
+.nav-links {
+    list-style-type: none;
+    display: flex;
+}
+
+.nav-links a {
+    display: flex;
+    align-items: center;
+    color: var(--text-light);
+    font-weight: 500;
+    padding: 0 25px;
+    text-decoration: none;
+    transition: background-color 0.1s steps(2), color 0.1s steps(2);
+    position: relative;
+}
+
+.nav-links a:hover {
+    background-color: var(--accent);
+    color: #ffffff;
+}
+
+/* --- FILTRE --- */
+.filtre {
+    display: flex;
+    align-items: stretch;
+    gap: 0;
+    margin: 30px;
+    max-width: 450px;
+    border: 1px solid var(--panel-dark);
+    background-color: #ffffff;
+}
+
+.filtre label {
+    display: flex;
+    align-items: center;
+    padding: 0 16px;
+    background-color: var(--panel-dark);
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.filtre input {
+    flex: 1;
+    padding: 10px 14px;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: var(--text-dark);
+    font-family: var(--font);
+    font-size: 0.95rem;
+}
+
+.filtre button {
+    padding: 0 20px;
+    background-color: var(--accent);
+    color: #ffffff;
+    font-family: var(--font);
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    border: none;
+    border-left: 1px solid var(--panel-dark);
+    cursor: pointer;
+}
+
+.filtre button:hover {
+    background-color: var(--panel-dark);
+}
+
+/* --- GRILLE & CARTES (COULEURS D'ORIGINE #1A1A24) --- */
+.oeuvre-grid {
+    padding: 30px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 24px;
+}
+
+.oeuvre-card {
+    background-color: var(--panel-dark); /* Remis en #1A1A24 */
+    border: 1px solid var(--border);
+    border-radius: 0; /* Pas de coins arrondis génériques */
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+}
+
+.oeuvre-card:hover {
+    border-color: var(--accent);
+}
+
+.oeuvre-card img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 0;
+    border: 1px solid var(--border);
+    margin-bottom: 12px;
+}
+
+.oeuvre-card h3 {
+    margin: 0 0 10px;
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--accent); /* Titre rose d'origine */
+    line-height: 1.2;
+}
+
+.oeuvre-card p {
+    margin: 6px 0;
+    font-size: 0.9rem;
+    color: var(--text-light); /* Texte clair d'origine */
+}
+
+/* --- FOOTER --- */
+.site-footer {
+    border-top: 2px solid var(--panel-dark);
+    background-color: var(--panel-dark);
+    color: #ffffff;
+    padding: 30px;
+    margin-top: 60px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-text {
+    font-size: 0.85rem;
+    color: var(--text-light);
+}
+
+.footer-email {
+    color: #ffffff;
+    font-weight: 600;
+    text-decoration: none;
+    border-bottom: 1px solid var(--accent);
+}
+
+.footer-email:hover {
+    color: var(--accent);
+}
+
+/* --- AUTH (LOGIN / REGISTER) --- */
+.auth-page {
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px 0;
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 26rem;
+    padding: 32px;
+    background-color: var(--panel-dark);
+    border: 1px solid var(--border);
+    color: var(--text-light);
+}
+
+.auth-header {
+    margin-bottom: 28px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid var(--border);
+}
+
+.auth-header h1 {
+    margin: 0 0 8px;
+    padding: 0;
+    border: none;
+    font-size: 1.8rem;
+    color: #ffffff;
+}
+
+.auth-header p {
+    font-size: 0.9rem;
+    color: var(--text-light);
+}
+
+.auth-card a {
+    color: var(--accent);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.auth-card a:hover {
+    text-decoration: underline;
+}
+
+.auth-form {
+    display: grid;
+    gap: 20px;
+}
+
+.form-group {
+    display: grid;
+    gap: 8px;
+}
+
+.form-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+}
+
+.form-row a {
+    font-size: 0.8rem;
+}
+
+.auth-form label {
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-light);
+}
+
+.auth-form input[type="email"],
+.auth-form input[type="password"],
+.auth-form input[type="text"] {
+    width: 100%;
+    padding: 12px 14px;
+    background: transparent;
+    border: 1px solid var(--border);
+    border-radius: 0;
+    color: #ffffff;
+    font-family: var(--font);
+    font-size: 1rem;
+    outline: none;
+}
+
+.auth-form input[type="email"]:focus,
+.auth-form input[type="password"]:focus,
+.auth-form input[type="text"]:focus {
+    border-color: var(--accent);
+}
+
+.form-check {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.form-check input {
+    accent-color: var(--accent);
+}
+
+.form-check label {
+    font-size: 0.9rem;
+    font-weight: 500;
+    text-transform: none;
+    letter-spacing: 0;
+}
+
+.btn-primary {
+    padding: 14px;
+    background-color: var(--accent);
+    border: none;
+    border-radius: 0;
+    color: #ffffff;
+    font-family: var(--font);
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    cursor: pointer;
+}
+
+.btn-primary:hover {
+    background-color: #ffffff;
+    color: var(--panel-dark);
+}
+
+@media (max-width: 480px) {
+    .auth-page {
+        padding: 24px 16px 0;
+    }
+
+    .auth-card {
+        padding: 24px 20px;
+    }
+}
+
+/* --- ALERTES (template du TP, sans Tailwind) --- */
+.rounded-lg {
+    margin: 20px 30px 0;
+    padding: 16px 18px;
+    background-color: var(--panel-dark);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--accent);
+    color: var(--text-light);
+}
+
+/* Couleur d'accent selon le type (la classe du type est sur la div) */
+.rounded-lg.success { border-left-color: #5fb98a; }
+.rounded-lg.warning { border-left-color: #d9a441; }
+.rounded-lg.info    { border-left-color: #6fa3d8; }
+.rounded-lg.error   { border-left-color: var(--accent); }
+
+/* Structure interne */
+.rounded-lg .flex          { display: flex; align-items: flex-start; }
+.rounded-lg .flex-shrink-0 { flex-shrink: 0; }
+.rounded-lg .flex-1        { flex: 1; }
+.rounded-lg .ml-3          { margin-left: 14px; }
+.rounded-lg .mt-2          { margin-top: 6px; }
+.rounded-lg .ml-auto       { margin-left: auto; padding-left: 12px; }
+
+/* Icône d'alerte */
+.rounded-lg svg {
+    width: 20px;
+    height: 20px;
+    margin-top: 2px;
+}
+
+.rounded-lg.success svg { color: #5fb98a; }
+.rounded-lg.warning svg { color: #d9a441; }
+.rounded-lg.info svg    { color: #6fa3d8; }
+.rounded-lg.error svg   { color: var(--accent); }
+
+/* Titre et liste d'erreurs */
+.rounded-lg h3 {
+    margin: 0;
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.rounded-lg .text-sm {
+    font-size: 0.9rem;
+}
+
+.rounded-lg ul {
+    padding-left: 18px;
+    list-style: disc;
+}
+
+/* Bouton de fermeture */
+.rounded-lg button {
+    display: inline-flex;
+    padding: 4px;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.rounded-lg button svg {
+    width: 16px;
+    height: 16px;
+    margin-top: 0;
+    color: var(--text-light);
+}
+
+.rounded-lg button:hover svg {
+    color: var(--accent);
+}
+
+/* Texte réservé aux lecteurs d'écran (le mot « Fermer ») */
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+/* --- BOUTON DÉCONNEXION --- */
+.nav-links form {
+    display: flex;
+}
+
+.nav-links button {
+    display: flex;
+    align-items: center;
+    padding: 0 25px;
+    background: none;
+    border: none;
+    color: var(--text-light);
+    font-family: var(--font);
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.1s steps(2), color 0.1s steps(2);
+}
+
+.nav-links button:hover {
+    background-color: var(--accent);
+    color: #ffffff;
+}
+.nav-links a:not([href]) {
+    color: #ffffff;
+    font-weight: 700;
+    cursor: default;
+}
+
+.nav-links a:not([href]):hover {
+    background-color: transparent;
+    color: #ffffff;
+}
+
+/* ========================================================== partie de Tom ====================================================== */
+
+/* ========================================================== partie de Tom ====================================================== */
+
+/* --- BOUTON SUPPRIMER --- */
+.btn-danger {
+    display: block;
+    margin: 0 30px 30px;
+    padding: 10px 18px;
+    background: transparent;
+    border: 1px solid var(--accent);
+    border-radius: 0;
+    color: var(--accent);
+    font-family: var(--font);
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    cursor: pointer;
+    transition: background-color 0.1s steps(2), color 0.1s steps(2);
+}
+
+.btn-danger:hover {
+    background-color: var(--accent);
+    color: #ffffff;
+}
+
+.barre-outils {
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    margin: 30px;
+}
+
+.barre-outils .filtre {
+    margin: 0;
+}
+
+.barre-outils .btn-danger {
+    margin: 0;
+}
+
+/* --- FORMULAIRE D'ÉDITION / CRÉATION D'ŒUVRE --- */
+.oeuvre-form-page {
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px 0;
+}
+
+.oeuvre-form-card {
+    width: 100%;
+    max-width: 38rem;
+    padding: 32px;
+    background-color: var(--panel-dark);
+    border: 1px solid var(--border);
+    color: var(--text-light);
+}
+
+.form-row-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+@media (max-width: 540px) {
+    .form-row-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.auth-form input[type="number"],
+.auth-form select,
+.auth-form textarea {
+    width: 100%;
+    padding: 12px 14px;
+    background-color: var(--panel-dark);
+    border: 1px solid var(--border);
+    border-radius: 0;
+    color: #ffffff;
+    font-family: var(--font);
+    font-size: 1rem;
+    outline: none;
+}
+
+.auth-form textarea {
+    line-height: 1.5;
+    resize: vertical;
+}
+
+.auth-form input[type="number"]:focus,
+.auth-form select:focus,
+.auth-form textarea:focus {
+    border-color: var(--accent);
+}
+
+.auth-form select option {
+    background-color: var(--panel-dark);
+    color: #ffffff;
+}
+
+.auth-form input.is-invalid,
+.auth-form select.is-invalid {
+    border-color: var(--accent);
+}
+
+.error-message {
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--accent);
+}
+
+.form-actions {
+    display: flex;
+    gap: 14px;
+    margin-top: 8px;
+}
+
+.form-actions .btn-primary {
+    flex: 1;
+}
+
+.btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 20px;
+    background: transparent;
+    border: 1px solid var(--border);
+    border-radius: 0;
+    color: var(--text-light);
+    font-family: var(--font);
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    text-decoration: none;
+    cursor: pointer;
+    transition: border-color 0.1s steps(2), color 0.1s steps(2);
+}
+
+.btn-secondary:hover {
+    border-color: #ffffff;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+/* --- GRILLES & CARTES HARMONISÉES --- */
+.oeuvre-grid,
+.oeuvres-grid {
+    padding: 30px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    align-items: stretch;
+    gap: 24px;
+}
+
+.oeuvre-card {
+    position: relative;
+    background-color: var(--panel-dark);
+    border: 1px solid var(--border);
+    border-radius: 0;
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+.oeuvre-card:hover {
+    border-color: var(--accent);
+}
+
+/* Lien sur les cartes : on garde le titre rose et le texte clair */
+.oeuvre-card-link,
+.oeuvre-card-link:visited,
+.oeuvre-card-link:hover,
+.oeuvre-card-link:active {
+    display: block;
+    text-decoration: none;
+}
+
+.oeuvre-card-link h3 {
+    color: var(--accent);
+    text-decoration: none;
+}
+
+.oeuvre-card-link p {
+    color: var(--text-light);
+    text-decoration: none;
+}
+
+/* Liens internes (ex: nom du studio dans la carte ou la fiche) */
+.oeuvre-card p a,
+.oeuvre-detail p a {
+    position: relative;
+    z-index: 2;
+    margin-top: 0;
+    color: var(--accent);
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    transition: color 0.1s steps(2);
+}
+
+.oeuvre-card p a:hover,
+.oeuvre-detail p a:hover {
+    color: #ffffff;
+}
+
+/* --- ACTIONS DES CARTES (EDIT / SUPPRIMER) --- */
+.card-actions {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    gap: 10px;
+    margin-top: auto;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+}
+
+.card-actions form {
+    flex: 1;
+    display: flex;
+}
+
+.btn-card-edit,
+.btn-card-delete {
+    flex: 1;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 9px 12px;
+    background: transparent;
+    border-radius: 0;
+    font-family: var(--font);
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.1s steps(2), color 0.1s steps(2), border-color 0.1s steps(2);
+}
+
+.btn-card-edit {
+    border: 1px solid var(--border);
+    color: var(--text-light);
+}
+
+.btn-card-edit:hover {
+    border-color: #ffffff;
+    color: #ffffff;
+}
+
+.btn-card-delete {
+    border: 1px solid var(--accent);
+    color: var(--accent);
+}
+
+.btn-card-delete:hover {
+    background-color: var(--accent);
+    color: #ffffff;
+}
+
+/* --- CARTES DE STUDIOS (sans image, uniquement dans la grille principale) --- */
+.oeuvre-grid > .oeuvre-card:not(:has(img)):not(:has(.card-actions)),
+.oeuvres-grid > .oeuvre-card:not(:has(img)):not(:has(.card-actions)) {
+    min-height: 170px;
+    padding: 22px;
+    border-left: 3px solid var(--accent);
+    transition: border-color 0.1s steps(2), transform 0.1s steps(2);
+}
+
+.oeuvre-grid > .oeuvre-card:not(:has(img)):not(:has(.card-actions)):hover,
+.oeuvres-grid > .oeuvre-card:not(:has(img)):not(:has(.card-actions)):hover {
+    transform: translateY(-2px);
+}
+
+.oeuvre-grid > .oeuvre-card:not(:has(img)):not(:has(.card-actions)) h3,
+.oeuvres-grid > .oeuvre-card:not(:has(img)):not(:has(.card-actions)) h3 {
+    font-size: 1.2rem;
+    margin-bottom: 8px;
+}
+
+.oeuvre-grid > .oeuvre-card:not(:has(img)):not(:has(.card-actions)) .oeuvre-card-link + p,
+.oeuvres-grid > .oeuvre-card:not(:has(img)):not(:has(.card-actions)) .oeuvre-card-link + p {
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+.oeuvre-grid > .oeuvre-card:not(:has(img)):not(:has(.card-actions)) p:last-of-type,
+.oeuvres-grid > .oeuvre-card:not(:has(img)):not(:has(.card-actions)) p:last-of-type {
+    margin-top: auto;
+    padding-top: 12px;
+    border-top: 1px solid var(--border);
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-light);
+}
+
+/* --- PAGE STUDIO (BANDEAU + SOUS-TITRE) --- */
+.studio-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin: 40px 30px 20px;
+    padding: 28px 30px;
+    background-color: var(--panel-dark);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--accent);
+}
+
+.studio-header h1 {
+    margin: 0 0 6px;
+    padding: 0;
+    border: none;
+    font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+    color: #ffffff;
+}
+
+.studio-header p {
+    font-size: 1rem;
+    color: var(--text-light);
+}
+
+.section-subtitle {
+    margin: 30px 30px 0;
+    padding-bottom: 12px;
+    border-bottom: 2px solid var(--panel-dark);
+    font-size: 1.3rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: -0.02em;
+    color: var(--text-dark);
+}
+
+/* --- DÉTAIL D'UNE ŒUVRE (MANGA 2 COLONNES / ANIME 3 COLONNES) --- */
+.oeuvre-detail {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    column-gap: 32px;
+    row-gap: 12px;
+    align-items: start;
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 32px;
+    background-color: var(--panel-dark);
+    border: 1px solid var(--border);
+    border-radius: 0;
+}
+
+.oeuvre-detail:hover {
+    border-color: var(--accent);
+    transition: border-color 0.1s steps(2);
+}
+
+.oeuvre-detail h1 {
+    grid-column: 1 / -1;
+    margin: 0 0 12px;
+    padding: 0 0 16px;
+    font-size: clamp(1.6rem, 3vw, 2.4rem);
+    color: #ffffff;
+    border-bottom: 1px solid var(--border);
+}
+
+.oeuvre-detail img {
+    grid-column: 1;
+    grid-row: 2;
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    object-fit: cover;
+    border: 1px solid var(--border);
+    border-radius: 0;
+}
+
+.oeuvre-detail .oeuvre-info {
+    grid-column: 2;
+    grid-row: 2;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.oeuvre-detail p {
+    grid-column: 2;
+    margin: 0;
+    padding-bottom: 10px;
+    font-size: 0.95rem;
+    color: var(--text-light);
+    border-bottom: 1px solid var(--border);
+}
+
+.oeuvre-detail h2 {
+    grid-column: 2;
+    margin-top: 12px;
+    padding-bottom: 6px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--accent);
+}
+
+.oeuvre-detail h2 + p {
+    padding-bottom: 0;
+    line-height: 1.6;
+    border-bottom: none;
+}
+
+.oeuvre-detail a {
+    grid-column: 2;
+    justify-self: start;
+    margin-top: 16px;
+    font-weight: 600;
+    text-decoration: none;
+    color: var(--accent);
+    transition: color 0.1s steps(2);
+}
+
+.oeuvre-detail a:hover {
+    text-decoration: underline;
+}
+
+/* Passage en 3 colonnes quand l'œuvre est un Anime */
+.oeuvre-detail.oeuvre-detail--with-episodes {
+    max-width: 1320px;
+    grid-template-columns: 280px 1fr 360px;
+}
+
+/* --- COLONNE ÉPISODES COMPACTE À DROITE --- */
+.oeuvre-episodes {
+    grid-column: 3;
+    grid-row: 2;
+    padding-left: 28px;
+    border-left: 1px solid var(--border);
+}
+
+.oeuvre-episodes > h2 {
+    margin: 0 0 12px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--border);
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--accent);
+}
+
+.oeuvre-episodes .oeuvres-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 0 8px 0 0;
+    max-height: 560px;
+    overflow-y: auto;
+}
+
+.oeuvre-episodes .oeuvres-grid::-webkit-scrollbar {
+    width: 6px;
+}
+
+.oeuvre-episodes .oeuvres-grid::-webkit-scrollbar-track {
+    background: #13131b;
+}
+
+.oeuvre-episodes .oeuvres-grid::-webkit-scrollbar-thumb {
+    background: var(--border);
+}
+
+.oeuvre-episodes .oeuvres-grid::-webkit-scrollbar-thumb:hover {
+    background: var(--accent);
+}
+
+/* Cartes d'épisodes fines (sans min-height) */
+.oeuvre-episodes .oeuvres-grid .oeuvre-card {
+    min-height: auto;
+    padding: 12px 14px;
+    background-color: #13131b;
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--accent);
+    transform: none;
+}
+
+.oeuvre-episodes .oeuvres-grid .oeuvre-card:hover {
+    transform: none;
+    border-color: var(--accent);
+}
+
+.oeuvre-episodes .oeuvres-grid .oeuvre-card h3 {
+    margin: 0 0 4px;
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--accent);
+}
+
+.oeuvre-episodes .oeuvres-grid .oeuvre-card p {
+    margin: 0;
+    padding: 0;
+    border: none;
+    font-size: 0.92rem;
+    font-weight: 600;
+    color: #ffffff;
+    text-transform: none;
+    letter-spacing: normal;
+}
+
+.oeuvre-episodes .oeuvres-grid .oeuvre-card p:last-of-type {
+    margin-top: 4px;
+    padding-top: 0;
+    border-top: none;
+    font-size: 0.78rem;
+    font-weight: 400;
+    color: var(--text-light);
+    text-transform: none;
+}
+
+.oeuvre-episodes .oeuvres-grid > p {
+    padding-bottom: 0;
+    border-bottom: none;
+    font-style: italic;
+}
+
+/* --- RESPONSIVE TABLETTE & MOBILE --- */
+@media (max-width: 1024px) {
+    .oeuvre-detail.oeuvre-detail--with-episodes {
+        grid-template-columns: 240px 1fr;
+        margin: 30px;
+    }
+
+    .oeuvre-episodes {
+        grid-column: 1 / -1;
+        grid-row: 3;
+        margin-top: 16px;
+        padding-left: 0;
+        padding-top: 24px;
+        border-left: none;
+        border-top: 1px solid var(--border);
+    }
+
+    .oeuvre-episodes .oeuvres-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+        max-height: 420px;
+    }
+}
+
+@media (max-width: 768px) {
+    .oeuvre-detail {
+        grid-template-columns: 240px 1fr;
+        gap: 20px;
+        margin: 30px;
+        padding: 24px;
+    }
+}
+
+@media (max-width: 600px) {
+    .oeuvre-detail,
+    .oeuvre-detail.oeuvre-detail--with-episodes {
+        grid-template-columns: 1fr;
+        gap: 14px;
+        margin: 20px 30px;
+        padding: 20px;
+    }
+
+    .oeuvre-detail h1,
+    .oeuvre-detail img,
+    .oeuvre-detail .oeuvre-info,
+    .oeuvre-detail p,
+    .oeuvre-detail h2,
+    .oeuvre-detail a,
+    .oeuvre-episodes {
+        grid-column: 1;
+        grid-row: auto;
+    }
+
+    .oeuvre-detail img {
+        justify-self: center;
+    }
+}
+/* ========================================================== CORRECTIF GRILLE & LIENS CARTES ====================================================== */
+
+/* Masque la balise <a> vide générée par le navigateur avant chaque carte */
+.oeuvre-grid > a,
+.oeuvres-grid > a {
+    display: none;
+}
+
+/* Rend toute la carte cliquable via le lien interne */
+.oeuvre-card {
+    position: relative;
+}
+
+.oeuvre-card-link::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+}
+
+/* Garde le lien du studio et les boutons Edit/Supprimer cliquables au-dessus */
+.oeuvre-card p a,
+.card-actions {
+    position: relative;
+    z-index: 2;
+}
+/* ========================================================== CORRECTIF BOUTONS ÉPISODES (SANS TOUCHER AU HTML) ====================================================== */
+
+/* 1. Bouton « Ajouter un épisode » en haut (texte blanc lisible sur fond rose) */
+.oeuvre-detail a.btn-primary,
+.oeuvre-episodes a.btn-primary {
+    grid-column: auto;
+    justify-self: start;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 0 14px;
+    padding: 8px 14px;
+    background-color: var(--accent);
+    border: 1px solid var(--accent);
+    color: #ffffff;
+    font-size: 0.78rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    text-decoration: none;
+}
+
+.oeuvre-detail a.btn-primary:hover,
+.oeuvre-episodes a.btn-primary:hover {
+    background-color: #ffffff;
+    border-color: #ffffff;
+    color: var(--panel-dark);
+    text-decoration: none;
+}
+
+/* 2. Alignement côte à côte de Modifier et Supprimer dans la carte d'épisode */
+.oeuvre-episodes .oeuvres-grid .oeuvre-card {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: stretch;
+    column-gap: 8px;
+    row-gap: 4px;
+}
+
+.oeuvre-episodes .oeuvres-grid .oeuvre-card h3,
+.oeuvre-episodes .oeuvres-grid .oeuvre-card p {
+    flex: 1 1 100%;
+}
+
+/* 3. Écrase le style="display:inline" du formulaire de suppression */
+.oeuvre-episodes .oeuvres-grid .oeuvre-card form {
+    flex: 1 1 110px;
+    display: flex !important;
+    margin-top: 8px;
+}
+
+/* 4. Format compact des deux boutons */
+.oeuvre-episodes .oeuvres-grid .oeuvre-card a.btn-secondary,
+.oeuvre-episodes .oeuvres-grid .oeuvre-card form button.btn-secondary {
+    flex: 1 1 110px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 8px;
+    padding: 6px 10px;
+    font-family: var(--font);
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.oeuvre-episodes .oeuvres-grid .oeuvre-card a.btn-secondary {
+    border: 1px solid var(--border);
+    color: var(--text-light);
+}
+
+.oeuvre-episodes .oeuvres-grid .oeuvre-card a.btn-secondary:hover {
+    border-color: #ffffff;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.oeuvre-episodes .oeuvres-grid .oeuvre-card form button.btn-secondary {
+    width: 100%;
+    margin-top: 0;
+    border: 1px solid var(--accent);
+    color: var(--accent);
+}
+
+.oeuvre-episodes .oeuvres-grid .oeuvre-card form button.btn-secondary:hover {
+    background-color: var(--accent);
+    color: #ffffff;
+}
+/* --- ALIGNEMENT BOUTON DÉCONNEXION --- */
+.nav-links li {
+    display: flex;
+    align-items: stretch;
+}
+
+.nav-links form {
+    display: flex;
+    align-items: stretch;
+    margin: 0;
+}
+
+.nav-links form button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    margin: 0;
+    padding: 0 25px;
+}
+
+/* ========================================================== CHAMPS DATE & FICHIER ====================================================== */
+
+/* --- CHAMP DATE (episodes/create & episodes/edit) --- */
+.auth-form input[type="date"] {
+    width: 100%;
+    padding: 12px 14px;
+    background-color: var(--panel-dark);
+    border: 1px solid var(--border);
+    border-radius: 0;
+    color: #ffffff;
+    font-family: var(--font);
+    font-size: 1rem;
+    outline: none;
+    color-scheme: dark; /* Affiche l'icône et le calendrier natif en sombre */
+}
+
+.auth-form input[type="date"]:focus,
+.auth-form input[type="date"].is-invalid {
+    border-color: var(--accent);
+}
+
+.auth-form input[type="date"]::-webkit-calendar-picker-indicator {
+    cursor: pointer;
+}
+
+/* --- CHAMP FICHIER & APERÇU IMAGE (oeuvres/create & oeuvres/edit) --- */
+.auth-form .form-group img {
+    display: block;
+    max-width: 120px;
+    height: auto;
+    border: 1px solid var(--border);
+    margin-bottom: 4px;
+}
+
+.auth-form input[type="file"] {
+    width: 100%;
+    padding: 10px 12px;
+    background-color: var(--panel-dark);
+    border: 1px solid var(--border);
+    border-radius: 0;
+    color: var(--text-light);
+    font-family: var(--font);
+    font-size: 0.9rem;
+    outline: none;
+    cursor: pointer;
+}
+
+.auth-form input[type="file"]:focus,
+.auth-form input[type="file"].is-invalid {
+    border-color: var(--accent);
+}
+
+.auth-form input[type="file"]::file-selector-button {
+    margin-right: 14px;
+    padding: 8px 14px;
+    background-color: var(--accent);
+    border: none;
+    border-radius: 0;
+    color: #ffffff;
+    font-family: var(--font);
+    font-size: 0.78rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    cursor: pointer;
+    transition: background-color 0.1s steps(2), color 0.1s steps(2);
+}
+
+.auth-form input[type="file"]::file-selector-button:hover {
+    background-color: #ffffff;
+    color: var(--panel-dark);
+}
+
+
+/* --- CASES À COCHER DES GENRES (oeuvres/create & oeuvres/edit) --- */
+.genres-checkboxes {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); /* autant de colonnes que la largeur le permet */
+    gap: 10px 16px;
+    padding: 14px;
+    border: 1px solid var(--border);
+    max-height: 220px;   /* beaucoup de genres : la boîte défile au lieu d'allonger la page */
+    overflow-y: auto;
+}
+
+/* on annule le style "petites majuscules" des labels du formulaire pour les genres */
+.auth-form .genre-option {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.85rem;
+    font-weight: 400;
+    text-transform: none;
+    letter-spacing: normal;
+    color: var(--text-light);
+    cursor: pointer;
+}
+
+.genre-option input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    margin: 0;
+    accent-color: var(--accent);  /* case cochée en rose néon, comme le reste du site */
+    cursor: pointer;
+}
+/* ========================================================== LECTURES EN COURS (PROFIL) ====================================================== */
+
+.auth-page {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
+    gap: 24px;
+    max-width: calc(52rem + 64px);
+    margin: 0 auto;
+}
+
+.auth-page > .auth-card {
+    margin-top: 0 !important;
+    display: flex;
+    flex-direction: column;
+}
+
+.auth-page > .auth-card .auth-form {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.auth-page > .auth-card .auth-form .btn-primary {
+    margin-top: auto;
+}
+
+/* Bloc pleine largeur en dessous de Mon Profil et Mot de passe */
+.auth-card.lectures-card-full {
+    flex: 1 1 100%;
+    max-width: calc(52rem + 24px);
+}
+
+/* En-tête seul en haut avec le titre à gauche et + Ajouter à droite */
+.lectures-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+}
+
+.lectures-empty {
+    color: var(--text-light);
+    font-size: 0.9rem;
+}
+
+/* Grille de 3 cartes par ligne en dessous */
+.lectures-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+@media (max-width: 768px) {
+    .lectures-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Chaque carte de lecture dans la grille */
+.lecture-item {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 14px;
+    padding: 18px;
+    background-color: #13131b;
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--accent);
+}
+
+.lecture-item:hover {
+    border-color: var(--accent);
+}
+
+.lecture-item-info strong {
+    display: block;
+    font-size: 1.05rem;
+    color: #ffffff;
+}
+
+.lecture-item-progress {
+    margin: 6px 0 0;
+    font-size: 0.85rem;
+    color: var(--accent);
+    font-weight: 600;
+}
+
+.lecture-item-actions {
+    display: flex;
+    gap: 8px;
+    margin-top: auto;
+}
+
+.lecture-item-actions .btn-primary,
+.lecture-item-actions .btn-secondary {
+    flex: 1;
+    padding: 8px 10px;
+    font-size: 0.72rem;
+}
+
+/* Fenêtres modales cachées par défaut */
+.lecture-modal-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 50;
+    background-color: rgba(0, 0, 0, 0.75);
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.lecture-modal-overlay.is-open {
+    display: flex;
+}
+
+.lecture-modal-box {
+    width: 100%;
+    max-width: 28rem;
+}
+
+.lecture-modal-box--sm {
+    max-width: 24rem;
+}
+
+.lecture-modal-footer {
+    display: flex;
+    gap: 12px;
+    margin-top: 8px;
+}
+
+.lecture-modal-footer .btn-primary,
+.lecture-modal-footer .btn-secondary {
+    flex: 1;
+}

@@ -1,0 +1,116 @@
+/* Style de la page (Thème clair et minimaliste) */
+body {
+    background-color: #ffffff;
+    color: #1a1a1a;
+    font-family: sans-serif;
+}
+
+.pageContact {
+    max-width: 450px;
+    margin: 50px auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.pageContact h1 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.pageContact h3 {
+    font-size: 1rem;
+    font-weight: normal;
+    color: #666666; /* Gris neutre pour les sous-titres */
+    margin: 5px 0;
+}
+
+/* Conteneur global du formulaire */
+.controls {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    text-align: left; /* Aligne le texte des <p> à gauche */
+    margin-top: 30px;
+}
+
+/* Style des labels <p> juste au-dessus des inputs */
+.controls p {
+    margin: 10px 0 2px 0;
+    font-size: 0.95rem;
+    font-weight: 600; /* Légèrement gras pour bien séparer du reste */
+    color: #1a1a1a;
+}
+
+/* Style des inputs texte */
+.controls input[type="text"] {
+    width: 100%;
+    box-sizing: border-box;
+    background-color: #fafafa; /* Fond très légèrement grisé pour les cases */
+    border: 1px solid #cccccc; /* Bordures fines nettes */
+    border-radius: 4px;
+    padding: 12px;
+    color: #1a1a1a;
+    font-size: 1rem;
+    outline: none;
+}
+
+/* Focus net : juste la bordure qui passe sur ta couleur d'accent */
+.controls input[type="text"]:focus {
+    border-color: #ff3333;
+}
+
+/* Gestion du bloc Checkbox + Texte */
+.conditions {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin: 15px 0 10px 0;
+}
+
+/* Force la checkbox à rester alignée à gauche */
+.conditions input[type="checkbox"] {
+    margin-top: 4px;
+    cursor: pointer;
+}
+
+/* Surcharge du style du <p> pour les conditions uniquement */
+.conditions p {
+    margin: 0;
+    font-size: 0.85rem;
+    font-weight: normal;
+    color: #666666;
+    line-height: 1.4;
+}
+
+/* Style moderne et plat pour les deux boutons */
+.styleButton {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px;
+    margin-top: 8px;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+    border: none;
+}
+
+/* Bouton Envoyer (Rouge mat propre) */
+input[type="submit"].styleButton {
+    background-color: #ff3333;
+    color: #ffffff;
+}
+
+input[type="submit"].styleButton:hover {
+    background-color: #d92626;
+}
+
+/* Bouton Réinitialiser (Gris clair classique) */
+input[type="reset"].styleButton {
+    background-color: #eeeeee;
+    color: #444444;
+}
+
+input[type="reset"].styleButton:hover {
+    background-color: #e0e0e0;
+}
